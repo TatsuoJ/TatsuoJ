@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:000000,45:1a0005,75:7f001d,100:ff0033&text=JANSSEN%20JOSUÉ&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=%E2%9F%81%20SOFTWARE%20DEVELOPMENT%20%2F%2F%20QA%20%2F%2F%20IT%20SUPPORT%20%E2%9F%81&descAlignY=64&descSize=16" alt="Janssen Josué — Software Development, QA and IT Support" />
+<img width="100%" src="./assets/matrix-red.svg" alt="Janssen Josué — Software Development, QA and IT Support" />
 
 <a href="https://github.com/TatsuoJ">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=800&color=FF0033&center=true&vCenter=true&width=820&lines=%E2%9F%81+DESENVOLVIMENTO+DE+SOFTWARE;%E2%9F%81+QA+%2F%2F+TESTES+DE+SOFTWARE;%E2%9F%81+SUPORTE+T%C3%89CNICO+%2F%2F+INFRAESTRUTURA;%E2%9F%81+MANAUS+%2F%2F+REMOTO" alt="Desenvolvimento, QA e Suporte Técnico" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=800&color=FF0033&center=true&vCenter=true&width=820&lines=DESENVOLVIMENTO+DE+SOFTWARE;QA+%2F%2F+TESTES+DE+SOFTWARE;SUPORTE+T%C3%89CNICO+%2F%2F+INFRAESTRUTURA;MANAUS+%2F%2F+REMOTO" alt="Desenvolvimento, QA e Suporte Técnico" />
 </a>
 
 <br/>
@@ -16,57 +16,23 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=TatsuoJ&label=SIGNAL%20VIEWS&color=ff0033&style=for-the-badge" alt="Profile views" />
 
-<br/><br/>
-
-```text
-                         ⟁
-                    ╱    │    ╲
-              ─────╱─────┼─────╲─────
-                  ╱   ╱  │  ╲   ╲
-                 ╱   ╱   │   ╲   ╲
-            ────╱───╱────┼────╲───╲────
-                    ╲    │    ╱
-                     ╲   │   ╱
-                      ╲  │  ╱
-                       ╲ │ ╱
-                         ⟁
-              T A T S U O J // ONLINE
-```
-
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-## ⟁ // QUEM SOU
+## // QUEM SOU
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** em **Manaus, Amazonas**, com experiência em **suporte técnico, infraestrutura e ensino de programação**.
 
-Busco oportunidades de **estágio ou nível júnior** em:
+Busco oportunidades de **estágio ou nível júnior** em **desenvolvimento de software**, **QA/testes** e **suporte técnico**, remotamente ou em Manaus.
 
-- `</>` **Desenvolvimento de software**
-- `⟁` **QA e testes de software**
-- `⚙` **Suporte técnico**
+> **STATUS:** `open_to_work` · **ROLE:** `software_dev / qa / it_support` · **STACK:** `Node.js · Python · SQL · Docker`
 
-Tenho interesse em trabalho **remoto** e também em oportunidades **presenciais ou híbridas em Manaus**.
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-```text
-┌─[ JANSSEN@TATSUOJ ]──────────────────────────────[ ONLINE ]─┐
-│                                                             │
-│  > status ......... open_to_work                           │
-│  > role ........... software_dev / qa / it_support         │
-│  > location ....... Manaus, Brazil                         │
-│  > mode ........... remote / hybrid / on-site              │
-│  > stack .......... Node.js · Python · SQL · Docker        │
-│  > focus .......... APIs · testes · suporte · segurança    │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
+## // ARSENAL
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
-
-## ⟁ // ARSENAL
-
-### `</>` Desenvolvimento
+### Desenvolvimento
 
 <div align="center">
 
@@ -81,7 +47,7 @@ Tenho interesse em trabalho **remoto** e também em oportunidades **presenciais 
 
 </div>
 
-### `⟁` Banco de dados
+### Banco de dados
 
 <div align="center">
 
@@ -91,7 +57,7 @@ Tenho interesse em trabalho **remoto** e também em oportunidades **presenciais 
 
 </div>
 
-### `⚙` Ferramentas, QA e suporte
+### Ferramentas, QA e suporte
 
 <div align="center">
 
@@ -107,88 +73,50 @@ Tenho interesse em trabalho **remoto** e também em oportunidades **presenciais 
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-## ⟁ // PROJETOS EM DESTAQUE
+## // PROJETOS EM DESTAQUE
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+### FILE HUB — API de armazenamento de objetos
 
-### ⟁ FILE HUB
+Aplicação web e API REST para upload, listagem, download e exclusão de arquivos, com interface de arrastar e soltar, busca, filtros, ordenação e prévia de imagens.
 
-**API REST e interface web para armazenamento de objetos**
-
-Aplicação para upload, listagem, download e exclusão de arquivos, com interface de arrastar e soltar, busca, filtros, ordenação e prévia de imagens.
-
-```text
-+ Node.js / Express
-+ MinIO compatível com S3
-+ Docker Compose
-+ Testes de integração
-+ Integridade com SHA-256
-+ Erros 400 / 404 tratados
-+ Documentação e limites
-```
+- **Stack:** Node.js, Express, HTML/CSS/JavaScript, MinIO compatível com S3 e Docker Compose
+- **QA:** testes de integração com upload multipart, metadados, integridade por SHA-256 e erros 400/404
+- **Documentação:** instalação, variáveis de ambiente, rotas e limites do sistema
 
 <a href="https://github.com/TatsuoJ/api-armazenamento-minio">
-  <img src="https://img.shields.io/badge/ACESSAR_REPOSITÓRIO-FF0033?style=for-the-badge&logo=github&logoColor=white" alt="Ver File Hub no GitHub" />
+  <img src="https://img.shields.io/badge/ACESSAR_FILE_HUB-FF0033?style=for-the-badge&logo=github&logoColor=white" alt="Ver File Hub no GitHub" />
 </a>
 
-    </td>
-    <td width="50%" valign="top">
+### CYBERSHIELD ANALYTICS — MVP contra engenharia social
 
-### ⟁ CYBERSHIELD ANALYTICS
+Projeto acadêmico em equipe para conscientização sobre golpes digitais, com simulações, microlearning e dashboard de telemetria.
 
-**MVP acadêmico contra engenharia social**
-
-Projeto em equipe para conscientização sobre golpes digitais, com simulações, microlearning e dashboard de telemetria.
-
-```text
-+ Node.js / Express
-+ PostgreSQL
-+ Arquitetura MVC
-+ HTML / CSS / JavaScript
-+ Bootstrap / Chart.js
-+ Consultas analíticas em SQL
-+ Segurança e UX
-```
+- **Stack:** Node.js, Express, PostgreSQL, HTML/CSS/JavaScript, Bootstrap e Chart.js
+- **Arquitetura:** MVC, com consultas analíticas em SQL
+- **Foco:** segurança, experiência do usuário e análise de dados
 
 <a href="https://github.com/TatsuoJ/cybershield-analytics">
-  <img src="https://img.shields.io/badge/ACESSAR_REPOSITÓRIO-FF0033?style=for-the-badge&logo=github&logoColor=white" alt="Ver CyberShield Analytics no GitHub" />
+  <img src="https://img.shields.io/badge/ACESSAR_CYBERSHIELD-FF0033?style=for-the-badge&logo=github&logoColor=white" alt="Ver CyberShield Analytics no GitHub" />
 </a>
 
-    </td>
-  </tr>
-</table>
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-<div align="center">
+## // TRAJETÓRIA
 
-<a href="https://github.com/TatsuoJ/api-armazenamento-minio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TatsuoJ&repo=api-armazenamento-minio&bg_color=0a0a0a&title_color=ff0033&text_color=ffffff&icon_color=ff0033&border_color=33000d&hide_border=false" alt="File Hub" />
-</a>
-<a href="https://github.com/TatsuoJ/cybershield-analytics">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TatsuoJ&repo=cybershield-analytics&bg_color=0a0a0a&title_color=ff0033&text_color=ffffff&icon_color=ff0033&border_color=33000d&hide_border=false" alt="CyberShield Analytics" />
-</a>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
-
-## ⟁ // TRAJETÓRIA
-
-```text
-2026 ──⟁ Professor de Informática e Programação — CETAM
-2025 ──⟁ Estagiário de TI — Secretaria de Estado de Saúde do Amazonas
-2023 ──⟁ Suporte Técnico — Player Games
-2021 ──⟁ Estagiário Administrativo — Ministério Público do Amazonas
-```
+| Ano | Experiência |
+|---|---|
+| 2026 | Professor de Informática e Programação — CETAM |
+| 2025 | Estagiário de TI — Secretaria de Estado de Saúde do Amazonas |
+| 2023 | Suporte Técnico — Player Games |
+| 2021 | Estagiário Administrativo — Ministério Público do Amazonas |
 
 Essa trajetória me deu uma base prática em **atendimento a usuários, manutenção de computadores, redes, infraestrutura, documentação e explicação de conceitos técnicos** — habilidades que levo para desenvolvimento e QA.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-## ⟁ // MISSÃO ATUAL
+## // MISSÃO ATUAL
 
 <div align="center">
 
@@ -202,25 +130,24 @@ Essa trajetória me deu uma base prática em **atendimento a usuários, manuten�
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-## ⟁ // SINAIS DO SISTEMA
+## // LINGUAGENS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TatsuoJ&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0a0a&title_color=ff0033&text_color=ffffff&icon_color=ff0033&border_color=33000d&hide_border=false" alt="Estatísticas do GitHub de Janssen" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TatsuoJ&layout=compact&langs_count=8&bg_color=0a0a0a&title_color=ff0033&text_color=ffffff&icon_color=ff0033&border_color=33000d&hide_border=false" alt="Linguagens mais usadas por Janssen" />
+<img width="520" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TatsuoJ&layout=compact&langs_count=8&bg_color=0a0a0a&title_color=ff0033&text_color=ffffff&icon_color=ff0033&border_color=33000d&hide_border=false" alt="Linguagens mais usadas por Janssen" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:ff0033,100:000000" alt="" />
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
-## ⟁ // IDIOMAS
+## // IDIOMAS
 
-- 🇧🇷 **Português:** nativo
-- 🇺🇸 **Inglês:** intermediário — EF SET B2
+- **Português:** nativo
+- **Inglês:** intermediário — EF SET B2
 
-## ⟁ // CANAL DE CONTATO
+## // CANAL DE CONTATO
 
 <div align="center">
 
@@ -233,19 +160,8 @@ Essa trajetória me deu uma base prática em **atendimento a usuários, manuten�
 
 <br/><br/>
 
-```text
-        ⟁
-   ╱────┼────╲
-  ╱  CODE     ╲
- │   TEST      │
-  ╲  SUPPORT  ╱
-   ╲────┼────╱
-        ⟁
-  LEARN // REPEAT
-```
-
 *Systems Analysis and Development student from Manaus, Brazil, focused on software development, QA, and IT support. Open to remote opportunities.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=150&color=0:ff0033,35:7f001d,70:1a0005,100:000000&section=footer" alt="" />
+<img width="100%" src="./assets/sigil-divider.svg" alt="" />
 
 </div>
