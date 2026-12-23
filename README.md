@@ -14,10 +14,6 @@
 
 Desenvolvedor de Manaus, estudante de Análise e Desenvolvimento de Sistemas na ESBAM. Trabalho com Node.js, Python e SQL, e tenho interesse particular por back-end, APIs e qualidade de software.
 
-Antes de programar profissionalmente, passei por suporte técnico, infraestrutura e ensino de programação. Essa bagagem aparece no meu jeito de construir: gosto de entender como o sistema se comporta para quem usa, documentar o que faço e testar o caminho infeliz, não só o caminho feliz.
-
-Aqui ficam os projetos que venho construindo e estudando.
-
 ## Tecnologias
 
 - **Linguagens:** Python, JavaScript, C, SQL
@@ -68,10 +64,6 @@ Atendimento a clientes, diagnóstico e manutenção de computadores e apoio téc
 **Estagiário Administrativo — Ministério Público do Amazonas**
 *2021 · Manaus, AM*
 Apoio administrativo e organização de documentos e processos internos.
-
-## Foco atual
-
-Aprofundar back-end com Node.js e Python, testes de integração e conteinerização com Docker. Também estudo segurança aplicada a aplicações web, tema que apareceu no CyberShield Analytics e continua me interessando.
 
 
 ## Idiomas
